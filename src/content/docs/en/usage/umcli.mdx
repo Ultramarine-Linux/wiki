@@ -45,10 +45,12 @@ Syntax: `um` [global options] command [command options]
 `tweaks` -- Manage Ultramarine Tweaks. Tweaks are Ansible playbooks or arbitrary shell scripts that modify the system following a preset. This can be used to configure specific software, change system settings, and more.
 
 - `list` -- Lists all available tweaks.
-- `enable tweaks` -- Enables a tweak.
-- `disable tweaks` -- Disables a tweak.
-- `run tweaks` -- Runs a script tweak
+- `enable TWEAK-NAME` -- Enables a tweak.
+- `disable TWEAK-NAME` -- Disables a tweak.
+- `run TWEAK-NAME` -- Runs a script tweak
 - `--yes`, `-y` -- Automatically answer yes to all prompts. Use with caution.
+
+Full command example: um tweaks enable TWEAK-NAME
 
 List of umcli Tweaks:
 
@@ -58,7 +60,7 @@ List of umcli Tweaks:
 | mtu-probing                | Toggleable | Enable MTU probing                        |                                             |
 | openssl-legacy-negotiation | Toggleable | Use unsafe legacy negotiation for OpenSSL | Should only be used if absolutely necessary |
 | sudo-pwfeedback            | Toggleable | Add `*` feedback when entering in password during a sudo prompt |                       |
-| cachyos-kernel             | Toggleable | Install the [CachyOS kernel](https://wiki.cachyos.org/features/kernel/) via the COPR, and enable as default kernel entry | If you are using Secure Boot, you will need to set up `sbctl` according to the CachyOS specification. More info can be found when enabling the tweak |
+| cachyos-kernel             | Toggleable | Install the [CachyOS kernel](https://wiki.cachyos.org/features/kernel/) via the COPR, and enable as default kernel entry | If you are using Secure Boot, you will need to set up `sbctl` according to the CachyOS specification. More info can be found when enabling the tweak. Note: Your CPU must be x86-64_v3 to use cachyos-kernel, If you are unsure if your CPU meets this requirement you can check [here](https://x86-64.net/check/) |
 | nix                        | Toggleable | Install/Uninstall the Nix package manager |                                             |
 
 ## Planned Features
