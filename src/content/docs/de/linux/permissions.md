@@ -5,7 +5,7 @@ description: "How permissions work on Linux."
 
 On Linux, permissions are used to determine who can read, write, and execute files, or do certain actions.
 
-Users are seperated into various groups with different IDs, and each file or action can be assigned a permission level.
+Users are separated into various groups with different IDs, and each file or action can be assigned a permission level.
 
 A user can be assigned a permission level that is higher than the permission level of the group they are in. And users in a group can do certain things that other users cannot.
 
