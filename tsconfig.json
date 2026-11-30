@@ -4,5 +4,8 @@
     "jsx": "preserve",
     "skipLibCheck": true,
     "strictNullChecks": true,
+    "paths": {
+      "@components/*": ["./src/components/*"],
+    },
   },
 }
