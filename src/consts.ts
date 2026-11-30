@@ -77,7 +77,7 @@ export const SIDEBAR: Sidebar = {
       { text: "Keyboard Configuration", link: "en/usage/keyboard-cfg" },
       { text: "Shell Configuration", link: "en/usage/shell-cfg" },
       {
-        text: "Switching Desktop Environments",
+        text: "Switching Between Varients",
         link: "en/usage/hop",
       },
       { text: "Ultramarine Niri", link: "en/usage/niri" },
