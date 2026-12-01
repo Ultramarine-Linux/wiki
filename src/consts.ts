@@ -14,8 +14,6 @@ export const OPEN_GRAPH = {
 
 export const KNOWN_LANGUAGES = {
   English: "en",
-  hindi: "hi",
-  Русский: "ru",
 } as const;
 export const KNOWN_LANGUAGE_CODES = Object.values(KNOWN_LANGUAGES);
 
@@ -109,12 +107,5 @@ export const SIDEBAR: Sidebar = {
     //   { text: "ARM Chromebooks (Beta)", link: "en/chromebook/armbeta" },
     //   { text: "Terminology", link: "en/chromebook/terminology" },
     // ],
-  },
-  ru: {
-    Введение: [{ text: "Добро пожаловать!", link: "ru/welcome" }],
-    Вклад: [{ text: "Обзор", link: "ru/contributing/contributorguide" }],
-  },
-  hi: {
-    Introduction: [{ text: "स्वागत है", link: "hi/welcome" }],
   },
 };
