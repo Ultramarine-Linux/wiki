@@ -133,14 +133,14 @@ dd if=/dev/sda of=/dev/mmcblk0 bs=4M status=progress
 
 If you're using other devices, adjust accordingly. If your're using an SD card to install to eMMC, or a USB stick to install to UFS, both devices will show as 'mmcblkX' (mmcblk 0/1/2), and 'sdX' (sd a/b/c). Adjust the numbers/letters accordingly.
 
-Once `dd` is done, verify the Submarine partition on the internal storage shows 'ChromeOS Kernel' as a flag. You can use Partition Manager on Ultramarine Desktop, or the Disks app on the Shades. Simply select the disk and partition, the label should appear under the logical view.
+7. Once `dd` is done, verify the Submarine partition on the internal storage shows 'ChromeOS Kernel' as a flag. You can use KDE Partition Manager on Ultramarine Desktop, or the Disks app on the Shades. Simply select the disk and partition, the label should appear under the logical view.
 
 ### ISO Images:
 
 1. Flash an [Ultramarine ISO Image](https://ultramarine-linux.org/download/) to a USB Drive or SD Card.
 2. Flash submarine.bin to another USB Drive or SD Card.
 3. Plug in both drives you just flashed to the Chromebook (a USB hub works!).
-4. Boot to the installer's live environment by pressing <kbd>Ctrl</kbd>+<kbd>U</kbd> (You shouldn't boot to a boot option that lists a kernel version (ex ultramarine-6.10.0-X-X-X), just boot to 'Ultramarine (VARIANT-NAME).' If you still have ChromeOS on the internal disk, it is likely that this will be the 14th entry, if not, it may be the 3rd). If it does not boot, restart and try a different Ultramarine entry.
+4. Boot to the installer's live environment by pressing <kbd>Ctrl</kbd>+<kbd>U</kbd> (You shouldn't boot to a boot option that lists a kernel version (ex `ultramarine-6.10.0-X-X-X`), just boot to `Ultramarine (VARIANT-NAME).` If you still have ChromeOS on the internal disk, it is likely that this will be the 14th entry, if not, it may be the 3rd). If it does not boot, restart and try a different Ultramarine entry.
 5. In the live environment of the ISO, install as normal.
 6. Once the install is done, return to the live environment desktop. Make a new 16MiB ext4 partition, this can be done by resizing the 'root' partition (the largest one).
 7. flash [submarine.kpart](https://nightly.link/FyraLabs/submarine/workflows/build/main/submarine-x86_64.zip) to the new partition, and set flags with cgpt (may have to install `vboot-utils`).
