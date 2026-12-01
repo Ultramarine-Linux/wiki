@@ -19,12 +19,9 @@
     "@docsearch/css": "^5.2.0",
     "@docsearch/react": "^5.2.0",
     "@iconify-json/bi": "^1.2.7",
-    "@iconify-json/lucide": "^1.2.156",
     "@iconify-json/ph": "^1.2.2",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "astro": "^7.4.12",
+    "astro": "^7.4.13",
     "astro-icon": "^1.2.0",
     "preact": "^11.2.0",
     "react": "^19.3.1",
@@ -34,6 +31,6 @@
     "html-escaper": "^3.0.3",
     "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
-    "wrangler": "^4.164.0"
+    "wrangler": "^4.168.0"
   }
 }
