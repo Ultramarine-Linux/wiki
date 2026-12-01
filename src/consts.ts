@@ -94,8 +94,9 @@ export const SIDEBAR: Sidebar = {
       { text: "Security and Privacy", link: "en/linux/securityprivacy" },
     ],
     "Release Notes": [
-      { text: "Ultramarine 44 Upgrades", link: "en/release/44-upgrades" },
-      { text: "Budgie SDDM", link: "en/release/budgie-sddm" },
+      { text: "Ultramarine 45 Upgrades", link: "en/release/45-upgrades" },
+      // Remove Budgie page when 46 comes out
+      { text: "Budgie SDDM (Ultramarine 43)", link: "en/release/budgie-sddm" },
       { text: "Errata", link: "en/release/errata" },
       { text: "Differences with Fedora", link: "en/release/diff-fedora" },
     ],

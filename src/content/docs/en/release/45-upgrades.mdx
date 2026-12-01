@@ -1,0 +1,62 @@
+---
+title: Upgrades for Ultramarine 45
+description: "Notice for the 44 to 45 upgrade path."
+---
+
+import Alert from "@components/Docs/Alert.astro";
+
+We're proud to announce that upgrades to Ultramarine 45 (Cyberdyne) are ready right now in your variants's app store!
+
+Ultramarine 45 comes with the usual desktop and under-the-hood changes for our existing users.
+
+## Upgrading
+
+Per usual, everything is handled in your variants's app store. If you're on Plasma, it's called Discover. On GNOME, Budgie, or Xfce, it's called Software.
+
+<Alert type="warning">
+    Ultramarine Budgie images are no longer provided, and the upgrade path will no longer work after 45.
+    Please consider upgrading to Fedora Budgie or a different Ultramarine varient in the coming months.
+</Alert>
+
+You need to update your copy of Ultramarine 44 before the upgrade will become available.
+
+## Command Line
+
+In case the above doesn't work, you can always upgrade through the command line, using `dnf system-upgrade`.
+
+Run the following and follow the prompts:
+
+We now provide a way to update your system version all in one command (thanks Codeday interns!)
+
+```sh
+um system-version-upgrade
+```
+
+If you cannot use the above for whatever reason, the traditional command line method still works:
+
+```sh
+sudo dnf upgrade --refresh
+sudo dnf system-upgrade download --releasever=45
+sudo dnf offline reboot
+```
+
+### Upgrading Ultramarine WSL System Versions
+
+WSL works a bit differently, to upgrade to Ultramarine 44 WSL, run the following and follow the prompts:
+
+```sh
+sudo dnf upgrade --refresh
+sudo dnf distro-sync --releasever=45
+```
+
+## Note for Surface Users on 43
+
+Ultramarine for Surface users must ensure they update to 44, and then 45, using one of the methods below.
+
+## Getting Support
+
+If you need any help please reach out in [one of our chats.](/en/community/community)
+
+#### [Next Up: Budgie Display Manager Upgrades →](/en/release/budgie-sddm)
+
+#### [← Back To: Linux Concepts, Security and Privacy](/en/linux/securityprivacy)
