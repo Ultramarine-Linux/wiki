@@ -164,16 +164,34 @@ There can also be drawbacks to using TPM as well. Here are some reasons this cou
 
 ---
 
-## Taidan (Out-of-Box) Guide
+## Setup (Taidan) Guide
 
-After rebooting into the installed system, you will be greeted with our out-of-box app, Taidan.
-Below is a simple guide on each Taidan page.
+After rebooting into the installed system, you will be greeted with our setup app.
+Below is a simple guide on each setup page.
+
+### Accesibility Features
+
+![Accesibility Features Page](/assets/taidan/access.png)
+
+First, select any accessibility features needed. You can come back to this page at any time from the access button in the top right corner.
 
 ### Language Selection
 
 ![Language Selection](/assets/taidan/language.png)
 
-First, select your preferred language.
+Now, select your preferred language.
+
+### Keyboard Layout
+
+![Keyboard Selection](/assets/taidan/keyboard.png)
+
+Select your keyboard layout.
+
+
+![IME Selection](/assets/taidan/IME.png)
+
+If you speak a language that uses non-Latin characters, you can pick an additional input method as well.
+
 
 ### Welcome
 
@@ -181,23 +199,27 @@ First, select your preferred language.
 
 Select `Let's Go`
 
-### Keyboard Configuration
+### Appearance Settings
 
-![Keyboard Configuration](/assets/taidan/keyboard.png)
+![Appearance Settings](/assets/taidan/colours.png)
 
-Select your keyboard layout. If you're unsure, you probably just want the default.
+Select an accent colors and dark/light mode.
 
-### Hostname Creation
+![Appearance Settings](/assets/taidan/colours-ex.png)
 
-![Hostname Creation](/assets/taidan/hostname-creation.png)
+Setup adapts to your theme!
 
-Enter what you want your device's hostname to be.
+![Grub Theme Settings](/assets/taidan/grub.png)
+
+You can also configure the boot menu theme here.
 
 ### User Creation
 
 ![User Creation](/assets/taidan/user-creation.png)
 
-Enter what you want your name and username to be.
+Enter your name, we'll autofill a username for you (you can change it if you'd like.)
+
+Select a profile photo, or take one with your webcam.
 
 ### Password Creation
 
@@ -205,48 +227,93 @@ Enter what you want your name and username to be.
 
 Enter, and then re-enter, what you want your password to be.
 
+We suggest using a phrase you can easily remember rather than a jumble of numbers and letters.
+
+
+### Set Your Time Zone
+
+![Time Zone settings](/assets/taidan/time.png)
+
+Pick your time zone from the map, or search for city or zone.
+
 ### Connect to the Internet
 
 ![Connect to the Internet](/assets/taidan/internet.png)
 
-Here we can connect to the internet. If you have an Ethernet connection, it should connect with no configuration needed.
-If you need to connect to WiFi, open the WiFi picker and select your network.
+Connect to the internet to allow setup to download drivers and updates.
 
-### System Tweaks
+Select a WiFi network, if you have an wired connection, it should connect with no configuration needed.
 
-![System Tweaks](/assets/taidan/system-tweaks.png)
+![Captive Portal Browser](/assets/taidan/capnet.png)
 
-From here, you have the option to use the CachyOS Kernel, and enable MTU probing.
-This uses the `umcli` tool, and can always be enabled/disabled later on.
-For more information on umcli and these tweaks, see the [umcli](/en/usage/umcli) wiki page.
+If your network has a login page, select the Captive Portal button, complete sign-in, then close the browser.
+
+![Enterprise Settings](/assets/taidan/enterprise.png)
+
+If you're using a WPA3 Enterprise or 802.1x network, you can enter your credentials by pressing the settings button next to the network name.
+
+![Hostname setting](/assets/taidan/hostname.png)
+
+Before continuing, set how your device appears to other devices on the network.
+
+### Location Services
+
+![Location Services Page](/assets/taidan/location.png)
+
+Enable location services if you'd like to allow apps to request your location from the system. Fyra Labs never receives any location data.
+
+### Analytics
+
+![Analytics Page](/assets/taidan/analytics.png)
+
+Choose if you'd like to share some information about your system with Fyra Labs. You must make a choice before you can continue, turn the switch on or off.
+
+![Analytics Sample](/assets/taidan/analytics-sample.png)
+
+You can view all of the data collected by setup, it's only sent once you finish setup, so you can change your mind before finishing setup.
+
+This data is only collected once, and turning it on won't opt you in to any further data collection.
 
 ### Install Codecs and Drivers
 
-![Install Codecs and Drivers](/assets/taidan/codecs-and-drivers.png)
+![Install Codecs and Drivers](/assets/taidan/drivers.png)
 
-From here, you can leave the toggle enabled to install proprietary codecs and drivers.
+Leave the toggle enabled and select continue to install codecs and drivers.
 
-### Add Additional Input Methods
+Setup automatically detects the drivers needed by your hardware. If you didn't connect to the internet, you will not be able to install codecs and drivers during setup.
 
-![Add Additional Input Methods](/assets/taidan/input-methods.png)
+### Summary
 
-If you'd like, you can add an additional input method.
-The screenshot shown here is if you choose to add a new method.
-If you do not want to add one, feel free to skip this page.
+![Summary Page](/assets/taidan/summary.png)
 
-Once you press `Confirm and Setup System`, Taidan will start the configuration process, as seen below.
+This page shows a summary of what you've set up. If anything looks off, go back and fix it.
+
+![Summary Page](/assets/taidan/tweaks.png)
+
+If you'd like to apply any advanced tweaks, press the Advanced Tweaks button, and choose the tweaks you'd like to enable.
+
+You can also choose to install updates from this page, we suggest installing them to make sure you get off to a good start.
+
+Press `Looks Good!` and wait for setup to configure your system.
+
 
 ### Sit Back and Relax!
 
-![Installing Apps](/assets/taidan/installing-your-apps.png)
+![Configuring](/assets/taidan/working.png)
 
-Taidan is now configuring your system.
+Setup is now configuring your system.
+
+![Logs](/assets/taidan/logs.png)
+
+If you'd like to view technical logs, press the Show Logs button.
 
 ### Finished!
 
 ![End](/assets/taidan/end.png)
 
-You're all set! Select `Done` to be greeted with your new Ultramarine system.
+You're all set! Select `Done` to log in to your new system!
+
+If you chose to install updates, or installed NVIDIA drivers, you can choose to reboot now, or continue to login. If you continue to login, updates will be applied when you next reboot.
 
 We hope you enjoy using Ultramarine!
 
