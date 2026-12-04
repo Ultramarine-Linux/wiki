@@ -53,6 +53,11 @@ sudo dnf distro-sync --releasever=45
 
 Ultramarine for Surface users must ensure they update to 44, and then 45, using one of the methods above.
 
+## NMGUI and Netto
+It's safe to remove Netto and NMGUI after upgrading if you don't use them. Taidan (the setup tool) depended on them in the past, but doesn't anymore. Just run:
+
+`sudo dnf remove nmgui netto`
+
 ## Getting Support
 
 If you need any help please reach out in [one of our chats.](/en/community/community)
