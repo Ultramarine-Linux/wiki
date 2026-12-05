@@ -12,7 +12,7 @@
     "deploy": "wrangler deploy"
   },
   "dependencies": {
-    "@algolia/client-search": "^5.65.0",
+    "@algolia/client-search": "^5.65.1",
     "@astrojs/mdx": "^8.1.6",
     "@astrojs/preact": "^6.1.6",
     "@astrojs/react": "^7.1.9",
