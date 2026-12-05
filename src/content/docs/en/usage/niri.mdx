@@ -1,0 +1,236 @@
+---
+title: Ultramarine Niri
+description: "How to navigate Ultramarine Niri Edition"
+---
+
+import Alert from "@components/Docs/Alert.astro";
+import MouseButton from "@components/Docs/MouseButton.astro";
+
+## Niri Fundamentals
+
+[Niri] is different from a traditional desktop environment like Plasma or GNOME.
+Imagine it as an endless grid of rows and columns, where instead of windows overlapping each other, they tile side by side.
+You can slide windows along rows, or move them up and down into the columns of adjacent workspaces.
+
+Almost everything in Niri is done using keyboard shortcuts or trackpad gestures, most use the <kbd>Super</kbd> key (aka <kbd>Windows</kbd> or <kbd>⌘ Command</kbd> key).
+
+### Noctalia Shell
+
+Niri on its own only manages the behavior of windows. Everything else (bottom bar/panel, app launcher, notifications, lock screen, etc.) can be provided by many different applications.
+
+Ultramarine Niri comes preconfigured with [Noctalia], a desktop shell that bundles all of the aforementioned features together. We chose Noctalia because it provides a user-friendly desktop experience and lightweight memory usage.
+
+## Keybinds
+
+A list of default shortcuts, <kbd>Super</kbd> is the <kbd>Windows</kbd> / <kbd>Command</kbd> key.
+
+### Applications
+
+| Shortcut | Action |
+| --- | --- |
+| <kbd>Super</kbd> + <kbd>T</kbd> | Open terminal (Alacritty) |
+| <kbd>Super</kbd> + <kbd>B</kbd> | Open web browser (Firefox) |
+| <kbd>Super</kbd> + <kbd>E</kbd> | Open file manager (Nautilus) |
+| <kbd>Super</kbd> + <kbd>Q</kbd> | Close focused window |
+
+### Noctalia
+
+| Shortcut | Action |
+| --- | --- |
+| <kbd>Super</kbd> + <kbd>Space</kbd> | Open app launcher |
+| <kbd>Super</kbd> + <kbd>;</kbd> | Open control center |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>,</kbd> | Open Noctalia settings |
+| <kbd>Alt</kbd> + <kbd>Tab</kbd> | Switch windows |
+| <kbd>Super</kbd> + <kbd>/</kbd> | Show important hotkeys |
+
+### Moving Around
+
+| Shortcut | Action |
+| --- | --- |
+| <kbd>Super</kbd> + <kbd>←</kbd> | Focus column left |
+| <kbd>Super</kbd> + <kbd>→</kbd> | Focus column right |
+| <kbd>Super</kbd> + <kbd>↑</kbd> | Focus window above |
+| <kbd>Super</kbd> + <kbd>↓</kbd> | Focus window below |
+| <kbd>Super</kbd> + <kbd>Home</kbd> | Focus first column |
+| <kbd>Super</kbd> + <kbd>End</kbd> | Focus last column |
+| <kbd>Alt</kbd> + <kbd>Space</kbd> | Toggle overview |
+
+<Alert type="info">
+    <kbd>H</kbd>, <kbd>J</kbd>, <kbd>K</kbd>, and <kbd>L</kbd> work in place of the arrow keys in every shortcut on this page that uses them.
+</Alert>
+
+### Moving Windows
+
+| Shortcut | Action |
+| --- | --- |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>←</kbd> | Move column left |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>→</kbd> | Move column right |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>↑</kbd> | Move window up a column |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>↓</kbd> | Move window down a column |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>Home</kbd> | Move column to far left |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>End</kbd> | Move column to far right |
+| <kbd>Super</kbd> + <kbd>[</kbd> | Merge window into left column, or split it out |
+| <kbd>Super</kbd> + <kbd>]</kbd> | Merge window into right column, or split it out |
+| <kbd>Super</kbd> + <kbd>,</kbd> | Pull next window into this column |
+| <kbd>Super</kbd> + <kbd>.</kbd> | Push bottom window out of this column |
+| <kbd>Super</kbd> + <kbd>W</kbd> | Toggle column tabs |
+| <kbd>Super</kbd> + <kbd>V</kbd> | Toggle floating for window |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd> | Switch focus between floating and tiled windows |
+
+### Window Size
+
+| Shortcut | Action |
+| --- | --- |
+| <kbd>Super</kbd> + <kbd>R</kbd> | Cycle preset column widths |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> | Cycle preset column widths backwards |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> | Cycle preset window heights |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>R</kbd> | Reset window height |
+| <kbd>Super</kbd> + <kbd>-</kbd> | Make column 10% narrower |
+| <kbd>Super</kbd> + <kbd>=</kbd> | Make column 10% wider |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>-</kbd> | Make window 10% shorter |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>=</kbd> | Make window 10% taller |
+| <kbd>Super</kbd> + <kbd>F</kbd> | Maximize column |
+| <kbd>Super</kbd> + <kbd>M</kbd> | Maximize window to screen edges |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd> | Make window fullscreen |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>F</kbd> | Expand column to fill free space |
+| <kbd>Super</kbd> + <kbd>C</kbd> | Center column |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>C</kbd> | Center all visible columns |
+
+### Workspaces
+
+| Shortcut | Action |
+| --- | --- |
+| <kbd>Super</kbd> + <kbd>1</kbd>–<kbd>9</kbd> | Go to workspace 1–9 |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>1</kbd>–<kbd>9</kbd> | Move column to workspace 1–9 |
+| <kbd>Super</kbd> + <kbd>PageUp</kbd> | Go to workspace above |
+| <kbd>Super</kbd> + <kbd>PageDown</kbd> | Go to workspace below |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>PageUp</kbd> | Move column to workspace above |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>PageDown</kbd> | Move column to workspace below |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>PageUp</kbd> | Move workspace up |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>PageDown</kbd> | Move workspace down |
+| <kbd>Super</kbd> + <kbd>Scroll Wheel</kbd> | Switch workspaces |
+
+<Alert type="info">
+    <kbd>U</kbd> and <kbd>I</kbd> work in place of <kbd>PageDown</kbd> and <kbd>PageUp</kbd>.
+</Alert>
+
+### Multiple Monitors
+
+| Shortcut | Action |
+| --- | --- |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Arrow</kbd> | Focus monitor in that direction |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Arrow</kbd> | Move column to that monitor |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd> | Turn off monitors |
+
+### Screenshots
+
+| Shortcut | Action |
+| --- | --- |
+| <kbd>Print</kbd> or <kbd>Super</kbd> + <kbd>S</kbd> | Screenshot region |
+| <kbd>Super</kbd> + <kbd>Print</kbd> or <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> | Screenshot whole screen |
+| <kbd>Shift</kbd> + <kbd>Print</kbd> | Screenshot window |
+
+<Alert type="info">
+    No <kbd>Print</kbd> key? You can screenshot a region with <kbd>Alt</kbd> + <kbd>\\</kbd>, the screen with <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>\\</kbd>, or a window with <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>\\</kbd>.
+</Alert>
+
+### Sound, Media, and Brightness
+
+| Shortcut | Action |
+| --- | --- |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>=</kbd> | Volume up |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>-</kbd> | Volume down |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>M</kbd> | Mute audio |
+| <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd> | Mute microphone |
+| <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>=</kbd> | Brightness up |
+| <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>-</kbd> | Brightness down |
+
+### Session
+
+| Shortcut | Action |
+| --- | --- |
+| <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd> | Lock screen |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>E</kbd> or <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Delete</kbd> | Open session menu (log out, restart, shut down) |
+| <kbd>Super</kbd> + <kbd>Escape</kbd> | Toggle sending shortcuts to focused window (useful for VMs) |
+| <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd> | Toggle screen reader (Orca) |
+
+## Gestures
+
+### Trackpad
+
+| Gesture | Action |
+| --- | --- |
+| Three-finger swipe left or right | Scroll through columns |
+| Three-finger swipe up or down | Scroll through workspaces |
+| Four-finger swipe up or down | Toggle overview |
+
+### Mouse
+
+| Gesture | Action |
+| --- | --- |
+| Move cursor into top-left corner | Toggle overview |
+| <kbd>Super</kbd> + <MouseButton button="left" /> and drag | Move window |
+| <MouseButton button="right" /> while moving a window | Toggle dropping it as floating or tiled |
+| <kbd>Super</kbd> + <MouseButton button="right" /> and drag | Resize window |
+| <kbd>Super</kbd> + <MouseButton button="middle" /> and drag | Scroll columns (sideways) or switch workspaces (up and down) |
+| Double-<MouseButton button="left" /> a window's top or bottom edge | Reset window height |
+| Double-<MouseButton button="left" /> a window's left or right edge | Make column full width |
+| <kbd>Super</kbd> + <kbd>Scroll Wheel</kbd> | Switch workspaces |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Scroll Wheel</kbd> | Scroll through columns |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>Scroll Wheel</kbd> | Move column to workspace above or below |
+
+## Configuration
+
+### Niri
+
+Your personal changes to the Niri config go in `~/.config/niri/config.kdl` (`~` represents your user's home folder). This file starts with two `include` lines, one loads Ultramarine's defaults from `/etc/niri/config.kdl`, and the other loads the colors Noctalia generates for your theme. Anything you add below them is applied on top, so you only need to write the settings you want to change.
+
+For example, to make <kbd>Super</kbd> + <kbd>T</kbd> open Kitty instead of Alacritty, add this to the end of the file:
+
+```kdl
+binds {
+    Mod+T { spawn "kitty"; }
+}
+```
+
+`Mod` is the <kbd>Super</kbd> key. Niri applies your changes as soon as you save the file, and shows an error notification if something is wrong. Avoid editing `/etc/niri/config.kdl` directly, keeping your changes in their own file means you still get Ultramarine's improved defaults when updating. See the [Niri documentation][niri-config] for more.
+
+### Noctalia
+
+Most of Noctalia can be configured through its settings app. Changes are saved to `~/.local/state/noctalia/settings.toml` and override `~/.config/noctalia/`. See the [Noctalia docs][noctalia-docs] for more.
+
+<Alert type="info">
+    You can also sync theme changes with the login screen by going to **Security → Noctalia Greeter → Sync Now** in Noctalia settings.
+</Alert>
+
+#### Theming Apps
+
+Noctalia uses templates to recolor many apps to match your theme. You can toggle templates on or off, and browse many community templates for other apps, in **Settings → Templates**. See [Noctalia's app theming docs][noctalia-templates] for more.
+
+If an app hasn't picked up your colors (for example Thunderbird after you first set it up), apply the templates again:
+
+```sh
+noctalia msg templates-apply
+```
+
+<Alert type="info">
+    To theme Firefox, install the [Pywalfox extension][pywalfox] and restart Firefox once. We've already enabled the Firefox template, but decided not to install its accompanying extension by default.
+</Alert>
+
+## Troubleshooting
+
+### Black Screen in a Virtual Machine
+
+Niri needs a GPU with 3D acceleration and will not start with software rendering. In a virtual machine (GNOME Boxes, virt-manager, VirtualBox, etc.), enable **3D acceleration** in the VM's display settings. Without it, the screen stays black or stops at a text message about `import-environment`. See [Niri's notes on virtual machines][Niri-vm].
+
+[Niri]: https://github.com/niri-wm/niri
+[Noctalia]: https://noctalia.dev
+[Niri-config]: https://niri-wm.github.io/niri/Configuration%3A-Introduction.html
+[Niri-vm]: https://niri-wm.github.io/niri/Getting-Started.html#virtual-machines
+[noctalia-docs]: https://docs.noctalia.dev
+[noctalia-templates]: https://docs.noctalia.dev/noctalia/theming/app-theming/
+[pywalfox]: https://addons.mozilla.org/en-US/firefox/addon/pywalfox/
+
+#### [Next Up: umcli →](/en/usage/umcli)
+
+#### [← Back To: Switching Desktop Editions](/en/usage/hop)

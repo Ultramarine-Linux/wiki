@@ -3,9 +3,9 @@ title: "Raspberry Pi (Anywhere)"
 description: "Raspberry Pi in the Ultramarine Anywhere Initiative"
 ---
 
-import Alert from "../../../../components/Docs/Alert.astro";
+import Alert from "@components/Docs/Alert.astro";
 
-### Ultramarine Linux currently supports the Raspberry Pi 3 and 4/400. For information on other Pis, see [below](/en/anywhere/rpi#raspberry-pi-5).
+### Ultramarine currently supports the Raspberry Pi 3, 4/400, and 5/500.
 
 ## Selecting a Drive
 
@@ -17,16 +17,18 @@ Raspberry Pi 3 Series support only microSD cards. Your storage device must be 16
 
 You should also look for a class 10 SDHC or SDXC microSD.
 
-### Raspberry Pi 4 Series
+### Raspberry Pi 4 and 5 Series
 
-Raspberry Pi 4 Series support microSD cards and USB storage. Your storage device must be 16GB or larger.
+Raspberry Pi 4 Series support microSD cards and USB storage, and Pi 5 supports NVMe. Your storage device must be 16GB or larger.
 
-The best experience will be with an SSD connected over an adapter. A USB 3.0 flash drive will be on-par to slightly better then a microSD card. All of the options are good, it's up to your needs.
+The best experience will be with an SSD connected over an adapter or NVMe drive. A USB 3.0 flash drive will be on-par to slightly better then a microSD card. All of the options are good, it's up to your needs.
 
 ## Flashing the Image
 
-If you're using a Raspberry Pi 4/400, you can skip these steps and use
-[Raspberry Pi Imager instead](/en/anywhere/rpi#raspberry-pi-imager).
+Use [Raspberry Pi Imager instead](/en/anywhere/rpi#raspberry-pi-imager).
+
+If you want to do this manually, follow these steps:
+
 First, you will need to decompress it.
 
 - On Linux, run `unzstd FILENAME.img.zst`, you may need to install the `zstd` package
@@ -40,16 +42,16 @@ Grab a USB stick or SD Card! Use a flasher program to flash Ultramarine to your 
 
 Simply select the .img file, the device you're using, and click flash.
 
-You can also use the Disks application on Budgie, Xfce, and GNOME editions.
+You can also use KDE Partition Manager on Ultramarine Desktop, or the Disks application on the Shades.
 
 ## Raspberry Pi Imager
 
 - Install [Raspberry Pi Imager](https://www.raspberrypi.com/software/). You can grab this from the app store on Ultramarine. If you're on Windows or Mac you can [download it from here](https://www.raspberrypi.com/software/), or use it [directly in the Raspberry Pi firmware](https://www.raspberrypi.com/documentation/computers/getting-started.html#install-over-the-network). 
-- Open Raspberry Pi Imager, select 'Choose Device,' then select 'Raspberry Pi 4.'
-- Select 'Choose OS' then scroll down to 'Other General-Purpose OS,' select 'Ultramarine Linux,' then select your edition of choice.
+- Open Raspberry Pi Imager, select 'Choose Device,' then select 'Raspberry Pi 4' or 'Raspberry Pi 5'.
+- Select 'Choose OS' then scroll down to 'Other General-Purpose OS,' select 'Ultramarine,' then select your variant of choice.
 - Select 'Choose Storage,' and select your storage device you would like to flash to. Double check you have the correct device selected, as this is a destructive operation.
 - Select 'Next,' then select 'Yes.'
-- Once the flash and validation is complete, remove your disk, and insert it into your Raspberry Pi 4.
+- Once the flash and validation is complete, remove your disk, and insert it into your Raspberry Pi.
 
 ![](/assets/rpi-imager.png)
 
@@ -61,7 +63,7 @@ On first boot, the root file system will automatically be expanded, and you’ll
 
 That’s it! You’re ready to enjoy Ultramarine on your Raspberry Pi! We’re working hard on making the experience better so stay tuned!
 
-Fedora has upstream support for the Pi 4, 400, and 3. Ultramarine Anywhere intends to extend support to the Pi 5 and Zero 2.
+Fedora has upstream support for the Pi 4, 400, 5, and 3. Ultramarine Anywhere intends to extend support to the Zero 2.
 
 ## Packages
 

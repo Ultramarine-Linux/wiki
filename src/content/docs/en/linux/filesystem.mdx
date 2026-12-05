@@ -3,7 +3,7 @@ title: The File System
 description: "An overview of the file system in Linux."
 ---
 
-import Alert from "../../../../components/Docs/Alert.astro";
+import Alert from "@components/Docs/Alert.astro";
 
 There are a few notable differences in how files work on Linux when compared to Windows or macOS.
 
@@ -26,7 +26,7 @@ The directory structure is as follows:
 | /boot     | The bootloader and files used during early boot process. May usually be in a separate partition.                                                                             |
 | /dev      | Special device files for various purposes (`/dev/sda` for a drive, `/dev/null` for blank data, `/dev/random` for pseudo-random data, `/dev/tty` for terminal sessions, etc). |
 | /etc      | System-wide settings and configuration files.                                                                                                                                |
-| /home     | User files. This is where your stuff lives!                                                                                                                                  |
+| /home     | User files. Your stuff lives in a subfolder named after your username (like `/home/owen`), which is often referred to as `~`. |
 | /lib      | Libraries required for executables in `/bin` to function. May be also named `/lib<arch>`.                                                                                    |
 | /media    | Mount points for when the system mounts removable media, such as USB drives, SD cards, etc.                                                                                  |
 | /mnt      | Temporary mount points for media. Usually used when manually mounting a drive.                                                                                               |
@@ -59,7 +59,7 @@ Although this may sound magical, it does come at the cost of your CPU working a 
 
 ## File system formats
 
-Ultramarine Linux supports a wide variety of file systems, and can be configured to use any of them during installation.
+Ultramarine supports a wide variety of file systems, and can be configured to use any of them during installation.
 
 It currently supports most file systems that are supported by the Linux kernel, including:
 
@@ -80,7 +80,7 @@ It then creates 2 subvolumes, one for the root directory `/`, and one for the ho
 
 ### Remote Filesystems
 
-Ultramarine Linux can also mount remote file systems from a remote server or NAS, using the NFS, SFTP, SMB, and WebDAV protocols.
+Ultramarine can also mount remote file systems from a remote server or NAS, using the NFS, SFTP, SMB, and WebDAV protocols.
 
 #### [Next Up: Device Files →](../linux/devicefiles)
 

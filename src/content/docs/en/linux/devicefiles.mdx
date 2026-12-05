@@ -3,7 +3,7 @@ title: Device Files
 description: "Overview of various device files in /dev"
 ---
 
-import Alert from "../../../../components/Docs/Alert.astro";
+import Alert from "@components/Docs/Alert.astro";
 
 <Alert type="info">
   These files are an actual representation of all your hardware devices
@@ -86,7 +86,7 @@ nvme0n1     259:0    0 119.2G  0 disk
 In this specific case, it is configured in a Btrfs spanned (JBOD) volume, which in this case combines both `sda3` and `nvme0n1p1` into a single volume.
 
 <Alert type="info">
-  Ultramarine Linux's installer, *Anaconda* will automatically configure your
+  Ultramarine's installer, *Anaconda* will automatically configure your
   disks in a Btrfs spanned volume by default when multiple disks are selected.
 </Alert>
 

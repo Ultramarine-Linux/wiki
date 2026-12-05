@@ -4,8 +4,4 @@ extend-exclude = ["pnpm-lock.yaml", "src/content/docs/*/", "!src/content/docs/en
 
 [default]
 # skips "ABL" but not "abl"
-extend-ignore-re = ["\\bABL\\b"]
-
-[default.extend-words]
-# Errata typo
-enviroment = "enviroment"
+extend-ignore-re = ["\\bABL\\b", "as \"enviroment\""]

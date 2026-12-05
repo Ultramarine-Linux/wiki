@@ -1,11 +1,10 @@
 ---
 title: Installation
-description: "A guide on how to install Ultramarine Linux"
+description: "A guide on how to install Ultramarine"
 ---
 
-import Alert from "../../../../components/Docs/Alert.astro";
+import Alert from "@components/Docs/Alert.astro";
 
-If you're using an Anaconda image, proceed with the instructions below. If you're using a Readymade Preview image, go [here](#readymade).
 
 ![The Welcome Dialog box](/assets/welcome-window.png)
 
@@ -13,7 +12,7 @@ You can pick whichever you want, and you'll be able to start the installer later
 
 ## Anaconda
 
-After booting into the live system, you will see a dialog box asking you whether to start the installer or continue with the live system (note, depending on the edition, this dialog box may look different then the screenshot below).
+After booting into the live system, you will see a dialog box asking you whether to start the installer or continue with the live system (note, depending on the variant, this dialog box may look different then the screenshot below).
 
 ### Language Selection
 
@@ -66,114 +65,44 @@ After completing your system configuration, press the `Erase data and Install` b
 
 After the installation process is complete, Anaconda will prompt you to exit back to the live environment. You can reboot your device from the live environment.
 
-When the system reboots, you will be greeted with our out-of-box app, Taidan.
-For a guide on using Taidan, go [here](#taidan).
+When the system reboots, you will be greeted with our setup app.
+For a guide on getting through the setup, go [here](#setup-taidan-guide).
 
----
 
-## Readymade
+## Setup (Taidan) Guide
 
-### Language Selection
+After rebooting into the installed system, you will be greeted with our setup app.
+Below is a simple guide on each setup page.
 
-![The Language Selection Screen](/assets/readymade/language.png)
+<Alert type="warning">
 
-First, select your preferred language.
+If Setup is too small to use, press `Ctrl`+`+` or `Ctrl`+`-` to resize the window.
 
-### Welcome Screen
-
-![The Welcome Dialog box](/assets/readymade/install-or-try.png)
-
-From here you can select `Try` to continue using the live system, or `Install` to proceed with installation.
-You can select the `Install to Device` application on the desktop to install at any time.
-
-### Install Destination
-
-![Destination Selection](/assets/readymade/devices.png)
-
-Select the device you would like to install to. Make sure you select the correct device, since after installation the data on the selected device will be wiped.
-
-### Installation Type
-
-![Installation type](/assets/readymade/install-type.png)
-
-From here, select `Entire Disk`. Note that a custom option will come in future releases.
-
-You also have the option to encrypt your disk, and enable TPM encryption. When you encrypt your disk, you will be prompted to enter a password used for encryption. Note that this is in no way tied to your Ultramarine user password.
-
-<Alert type="info">
-  We recommend encrypting your disk for added security. Simply select the
-  "Encrypt" checkbox, and you will be prompted to enter a passphrase for encryption. You will need to enter this passphrase every time your system reboots.
 </Alert>
 
-For more information on how encryption works, refer [here](#encryption).
+### Accessibility Features
 
-### Confirmation
+![Accessibility Features Page](/assets/taidan/access.png)
 
-![Confirmation](/assets/readymade/confirm.png)
-
-Now, you are ready to install. Select `Install` to begin. You will then be taken to the page below, with links to our wiki, chats, and contribution information that will open in the live environment during the install.
-
-### Installing
-
-![Installing](/assets/readymade/installing.png)
-
-<Alert type="danger">
-  This process is **IRREVERSIBLE**. If you manage to stop the installer before
-  it finishes, you will end up with a broken system. <br /> To fix this, you
-  will have to reinstall.
-</Alert>
-
-After the installation process is complete, Readymade will prompt you to reboot your device.
-
-When the system reboots, you will be greeted with our out-of-box app, Taidan.
-For a guide on using Taidan, go [here](#taidan).
-
----
-
-## Encryption
-
-FDE (full-disk encryption) is a method to secure your data from potential theft/attack.
-It works by rendering all data unreadable (encrypted), unless unlocked with a matching authentication key (this typically occurs when the device is turned on).
-- In Anaconda, This authentication key can be unlocked using a passphrase. This means that if the drive was removed and placed into another computer, the data would still be unreadable until the passphrase is entered.
-- In Readymade, This authentication key can be unlocked using a passphrase or a device's TPM2. This means that if the drive was removed and placed into another computer, the data would still be unreadable until the passphrase is entered. If the drive was encrypted using TPM2, the data will be unreadable if attached to another device.
-
-BitLocker is common on Windows systems, FileVault is common on macOS systems, and LUKS is common on Linux systems. When enabling disk encryption when installing Ultramarine Linux, you are using LUKS.
-
-### LUKS Full-Disk Encryption
-
-LUKS (Linux Unified Key Setup), specifically LUKS2, is the standard disk encryption method on many Linux systems.
-
-LUKS uses a multi-layered encryption approach, meaning that when you use LUKS encryption, you enter a passphrase that is then used to unlock the master key, which is stored in the LUKS partition header. This master key is then used to unlock the partition's encrypted data. You will loose access to your data if the header is overwritten, or the password is forgotten.
-
-### TPM backed LUKS Full-Disk Encryption
-
-What a TPM is and how it works is beyond the scope for this wiki, refer [here](https://en.wikipedia.org/wiki/Trusted_Platform_Module) if you're interested.
-
-TPM encryption can be enabled in Readymade by selecting `Enable TPM` after selecting `Enable disk encryption`. Please note a TPM 2.0 is required for using TPM backed FDE in Readymade.
-
-TPM backed full-disk encryption replaces your LUKS password entry step by storing the decryption key (to the master key stored in the LUKS partition header) in the TPM instead. Here are some reasons this could be useful to you:
-
-- The TPM can detect malicious system changes, helping to prevent [evil maid attacks](https://en.wikipedia.org/wiki/Evil_maid_attack), among other vulnerabilities.
-- TPM backed FDE is also useful in preventing LUKS passphrase brute-forcing in the case of drive theft, as the only way to decrypt the master key is using the TPM associated with the drive (and it is much, much more difficult to crack the mastery key).
-- When using a TPM, you are also safe from keylogging and memory extraction attacks.
-
-There can also be drawbacks to using TPM as well. Here are some reasons this could not be useful to you:
-
-- TPM/motherboard failure can prevent data recovery. If this is a concern, we recommend creating a backup key.
-- If an entire computer is stolen, the encryption will still auto-decrypt itself, leaving a system with essentially user passphrase security only, which can be bypassed and broken.
-
----
-
-## Taidan (Out-of-Box) Guide
-
-After rebooting into the installed system, you will be greeted with our out-of-box app, Taidan.
-Below is a simple guide on each Taidan page.
+First, select any accessibility features needed. You can come back to this page at any time from the access button in the top right corner.
 
 ### Language Selection
 
 ![Language Selection](/assets/taidan/language.png)
 
-First, select your preferred language.
+Now, select your preferred language.
+
+### Keyboard Layout
+
+![Keyboard Selection](/assets/taidan/keyboard.png)
+
+Select your keyboard layout.
+
+
+![IME Selection](/assets/taidan/IME.png)
+
+If you speak a language that uses non-Latin characters, you can pick an additional input method as well.
+
 
 ### Welcome
 
@@ -181,23 +110,27 @@ First, select your preferred language.
 
 Select `Let's Go`
 
-### Keyboard Configuration
+### Appearance Settings
 
-![Keyboard Configuration](/assets/taidan/keyboard.png)
+![Appearance Settings](/assets/taidan/colours.png)
 
-Select your keyboard layout. If you're unsure, you probably just want the default.
+Select an accent colors and dark/light mode.
 
-### Hostname Creation
+![Appearance Settings](/assets/taidan/colours-ex.png)
 
-![Hostname Creation](/assets/taidan/hostname-creation.png)
+Setup adapts to your theme!
 
-Enter what you want your device's hostname to be.
+![Grub Theme Settings](/assets/taidan/grub.png)
+
+You can also configure the boot menu theme here.
 
 ### User Creation
 
 ![User Creation](/assets/taidan/user-creation.png)
 
-Enter what you want your name and username to be.
+Enter your name, we'll autofill a username for you (you can change it if you'd like.)
+
+Select a profile photo, or take one with your webcam.
 
 ### Password Creation
 
@@ -205,48 +138,93 @@ Enter what you want your name and username to be.
 
 Enter, and then re-enter, what you want your password to be.
 
+We suggest using a phrase you can easily remember rather than a jumble of numbers and letters.
+
+
+### Set Your Time Zone
+
+![Time Zone settings](/assets/taidan/time.png)
+
+Pick your time zone from the map, or search for city or zone.
+
 ### Connect to the Internet
 
 ![Connect to the Internet](/assets/taidan/internet.png)
 
-Here we can connect to the internet. If you have an Ethernet connection, it should connect with no configuration needed.
-If you need to connect to WiFi, open the WiFi picker and select your network.
+Connect to the internet to allow setup to download drivers and updates.
 
-### System Tweaks
+Select a WiFi network, if you have an wired connection, it should connect with no configuration needed.
 
-![System Tweaks](/assets/taidan/system-tweaks.png)
+![Captive Portal Browser](/assets/taidan/capnet.png)
 
-From here, you have the option to use the CachyOS Kernel, and enable MTU probing.
-This uses the `umcli` tool, and can always be enabled/disabled later on.
-For more information on umcli and these tweaks, see the [umcli](/en/usage/umcli) wiki page.
+If your network has a login page, select the Captive Portal button, complete sign-in, then close the browser.
+
+![Enterprise Settings](/assets/taidan/enterprise.png)
+
+If you're using a WPA3 Enterprise or 802.1x network, you can enter your credentials by pressing the settings button next to the network name.
+
+![Hostname setting](/assets/taidan/hostname.png)
+
+Before continuing, set how your device appears to other devices on the network.
+
+### Location Services
+
+![Location Services Page](/assets/taidan/location.png)
+
+Enable location services if you'd like to allow apps to request your location from the system. Fyra Labs never receives any location data.
+
+### Analytics
+
+![Analytics Page](/assets/taidan/analytics.png)
+
+Choose if you'd like to share some information about your system with Fyra Labs. You must make a choice before you can continue, turn the switch on or off.
+
+![Analytics Sample](/assets/taidan/analytics-sample.png)
+
+You can view all of the data collected by setup, it's only sent once you finish setup, so you can change your mind before finishing setup.
+
+This data is only collected once, and turning it on won't opt you in to any further data collection.
 
 ### Install Codecs and Drivers
 
-![Install Codecs and Drivers](/assets/taidan/codecs-and-drivers.png)
+![Install Codecs and Drivers](/assets/taidan/drivers.png)
 
-From here, you can leave the toggle enabled to install proprietary codecs and drivers.
+Leave the toggle enabled and select continue to install codecs and drivers.
 
-### Add Additional Input Methods
+Setup automatically detects the drivers needed by your hardware. If you didn't connect to the internet, you will not be able to install codecs and drivers during setup.
 
-![Add Additional Input Methods](/assets/taidan/input-methods.png)
+### Summary
 
-If you'd like, you can add an additional input method.
-The screenshot shown here is if you choose to add a new method.
-If you do not want to add one, feel free to skip this page.
+![Summary Page](/assets/taidan/summary.png)
 
-Once you press `Confirm and Setup System`, Taidan will start the configuration process, as seen below.
+This page shows a summary of what you've set up. If anything looks off, go back and fix it.
+
+![Summary Page](/assets/taidan/tweaks.png)
+
+If you'd like to apply any advanced tweaks, press the Advanced Tweaks button, and choose the tweaks you'd like to enable.
+
+You can also choose to install updates from this page, we suggest installing them to make sure you get off to a good start.
+
+Press `Looks Good!` and wait for setup to configure your system.
+
 
 ### Sit Back and Relax!
 
-![Installing Apps](/assets/taidan/installing-your-apps.png)
+![Configuring](/assets/taidan/working.png)
 
-Taidan is now configuring your system.
+Setup is now configuring your system.
+
+![Logs](/assets/taidan/logs.png)
+
+If you'd like to view technical logs, press the Show Logs button.
 
 ### Finished!
 
 ![End](/assets/taidan/end.png)
 
-You're all set! Select `Done` to be greeted with your new Ultramarine system.
+You're all set! Select `Done` to log in to your new system!
+
+If you chose to install updates, or installed NVIDIA drivers, you can choose to reboot now, or continue to login. If you continue to login, updates will be applied when you next reboot.
 
 We hope you enjoy using Ultramarine!
 
