@@ -1,0 +1,37 @@
+---
+title: "Pinebook Pro (Anywhere)"
+description: "Pinebook Pro in the Ultramarine Anywhere Initiative"
+---
+
+import Alert from "@components/Docs/Alert.astro";
+
+First, grab an image from [our website](https://ultramarine-linux.org/download).
+
+Now you will need to decompress it.
+
+- On Linux, run `unzstd FILENAME.img.zst`, you may need to install the `zstd` package
+- On Windows 11 or ChromeOS, zstd is natively supported. Decompress like you would a `.zip` file.
+- On Windows 10, use 7zip or WinRaR
+- On macOS, install `zstd` from [Homebrew](https://brew.sh/) (`brew install zstd`), then `unzstd FILENAME.img.zst`.
+
+Grab a USB stick or SD Card! Use a flasher program to flash Ultramarine to your storage device. [balenaEtcher](https://www.balena.io/etcher/) is an easy cross-platform choice.
+
+![](/assets/balenaetcher.png)
+
+Simply select the .img file, the device you're using, and click flash.
+
+You can also use KDE Partition Manager on Ultramarine Desktop, or the Disks application on the Shades.
+
+## First Boot
+
+On first boot, the root file system will automatically be expanded, and you’ll be prompted with our out-of-box app, [Taidan](/en/setup/installation/#taidan-out-of-box-guide).
+
+That’s it! You’re ready to enjoy Ultramarine on your Pinebook Pro! We’re working hard on making the experience better so stay tuned!
+
+## Notes
+
+If you have trouble with WiFi, install `linux-firmware-rpi`.
+
+#### [Next Up: ASUS ROG →](/en/anywhere/asus)
+
+#### [← Back To: Raspberry Pi](/en/anywhere/rpi)
