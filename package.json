@@ -24,7 +24,7 @@
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "astro-icon": "^1.2.0",
     "preact": "^11.2.0",
     "react": "^19.3.1",
