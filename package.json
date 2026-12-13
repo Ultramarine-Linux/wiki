@@ -32,7 +32,7 @@
   },
   "devDependencies": {
     "html-escaper": "^3.0.3",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-astro": "^1.1.2",
     "wrangler": "^4.171.0"
   }
