@@ -7,11 +7,11 @@ import Alert from "@components/Docs/Alert.astro";
 
 ## System Requirements
 
-If your computer could run Windows 7 well, chances are it'll run Ultramarine. You should check the [System Requirements](/en/hardware/requirements) to make sure
+If your computer could run Windows 7 well, chances are it'll run Ultramarine. Check the [System Requirements](/en/setup/requirements/) to be sure!
 
 ## Ultramarine Desktop
 
-We recommend Ultramarine Desktop, our preferred and most polished variant with the KDE Plasma desktop. 
+Ultramarine is distributed in various formats available for download from [our website](https://ultramarine-linux.org/download/). We recommend Ultramarine Desktop, our preferred and most polished variant using [KDE Plasma](https://kde.org/plasma-desktop/).
 
 ## The Shades
 
@@ -19,15 +19,12 @@ Ultramarine alternatively offers the following desktops:
 
 - **Xfce**: A lightweight and elegant experience designed to help you squeeze the most out of your device, or revive an old one.
 - **GNOME**: A simple, elegant, and intuitive desktop with a large ecosystem of apps and extensions.
-- **Niri**: A clean and user friendly scrollable desktop built on [Niri and Noctalia shell](/en/usage/niri). Features keybind-heavy navigation (good for power users).
+- **Niri**: A clean and user-friendly scrollable desktop shaped by [Noctalia shell](/en/usage/niri). Features keybind-heavy navigation (good for power users).
 
 Check the [System Requirements](/en/setup/requirements) to make sure your hardware is supported.
 
-Ultramarine is distributed in various formats available for download from [our website](https://ultramarine-linux.org).
-
 <Alert type="warning">
-  Fyra Labs cannot guarantee the safety or quality of images downloaded from
-  sites other than our website or FOSSTorrents
+Fyra Labs cannot guarantee the safety or quality of images downloaded from sites other than our website or FOSSTorrents.
 </Alert>
 
 ### Microsoft Surface Devices
@@ -37,26 +34,25 @@ Downloads can be found on our website, and more information can be found [here](
 
 ### Windows Subsystem for Linux
 
-Ultramarine offers a WSL build/application.
-This can be found on the microsoft store, with `winget`, or can be installed with a script found on it's anywhere page [here](../anywhere/wsl).
+Ultramarine offers a WSL build/application. This can be found on the Microsoft Store, on `winget`, or can be installed with a script found on its Anywhere page [here](../anywhere/wsl).
 
 ### Raw Images and Raspberry Pi
 
-Ultramarine is also available as a raw (preinstalled) image. These images are intended to be flashed directly to the drive your device will boot from (like an SSD or an SD card).
+Ultramarine is also available as a raw (pre-installed) image. These images are intended to be flashed directly to the drive your device will boot from (like an SSD or an SD card).
 
 These can be found in the [Raw Image](https://images.fyralabs.com/images/ultramarine/) sections of the download page.
 
 <Alert type="info">
-  If you're using a Raspberry Pi 4, you can skip these steps and use Raspberry
-  Pi Imager! Either insert an empty microSD and press shift at startup, or use
-  it on another device.
+If you're using a Raspberry Pi 4, you can skip these steps and use Raspberry
+Pi Imager! Either insert an empty microSD and press shift at startup, or use
+it on another device.
 </Alert>
 
 ## Verifying the Safety of an Ultramarine Image (Recommended)
 
 Ultramarine images have a matching checksum file that can be checked against the image itself.
 
-They can be downloaded by clicking the `View checksum` button on the [download page](https://ultramarine-linux.org/download/).
+They can be downloaded by clicking the `View Checksum` button on the [download page](https://ultramarine-linux.org/download/).
 
 ### Verifying the Checksum on Linux and macOS
 
@@ -79,11 +75,14 @@ CertUtil -hashfile PATH\TO\ULTRAMARINE.ISO SHA256
 ```
 
 <Alert type="info">
-  If you're using a Raspberry Pi, stop here and go to the [Raspberry Pi
-  instructions](/en/anywhere/rpi)
+If you're using a Raspberry Pi, stop here and go to the [Raspberry Pi instructions](/en/anywhere/rpi).
 </Alert>
 
 ## Creating the Installer
+
+<Alert type="info">
+Rufus has been known to cause issues with Ultramarine images.
+</Alert>
 
 Grab a USB stick! Use a flasher program to create an installer from the image. [balenaEtcher](https://www.balena.io/etcher/) is an easy cross-platform choice.
 
@@ -91,24 +90,19 @@ Grab a USB stick! Use a flasher program to create an installer from the image. [
 
 You can also use [Fedora Media Writer](https://github.com/FedoraQt/MediaWriter), or the Disks application on Ultramarine Xfce and Ultramarine GNOME.
 
-<Alert type="info">
-  Rufus has been known to cause issues with Ultramarine images.
-</Alert>
-
 ## Booting the Installer
 
-After flashing the image to your installer, you can boot to Ultramarine by plugging in the installer and restarting your computer.
+After flashing the image to your installer, you can boot to Ultramarine by plugging in your USB and restarting your computer.
 
 Most computers have a special key that can be used to select a boot device, or to enter the setup screen. This varies from brand to brand, check the [BIOS Keys Page](/en/hardware/bioskeys) for how to enter the boot menu on your machine.
 
 <Alert type="info">
-  If you're currently using Windows 10 (or newer) head to the recovery section
-  of settings and select "Advanced Restart". Once there, select "Use a Device".
+If you're currently using Windows 10 (or newer) head to the recovery section
+of settings and select "Advanced Restart". Once there, select "Use a Device".
 </Alert>
 
 <Alert type="info">
-  If you're currently using Linux, you may be able to enter the BIOS by running
-  `sudo systemctl reboot --firmware`
+If you're currently using Linux, you can enter the BIOS by running: `sudo systemctl reboot --firmware`
 </Alert>
 
 ## Footnotes
