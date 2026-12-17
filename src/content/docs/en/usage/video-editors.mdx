@@ -7,40 +7,37 @@ import Alert from "@components/Docs/Alert.astro";
 
 Many video editors are available on Ultramarine. Here are some of the best.
 
-## KdenLive
+## Editors for Personal Use
 
-Kdenlive is a free and open-source video editor designed for all use-cases. It features color mixing, configurable shortcuts, motion tracking, and more. Download it from your app store or find it here:
+These editors are great for passion projects, hobbyists, and relatively simple video editing. Best part is: They're all free!
 
-- [Flathub](https://flathub.org/en/apps/org.kde.kdenlive)
-- [KDE Applications](https://apps.kde.org/kdenlive/)
+### Kdenlive
 
-## OpenShot
+[Kdenlive](https://apps.kde.org/kdenlive/) is a free and open-source video editor designed for all use-cases. It features color mixing, configurable shortcuts, motion tracking, and more. Download it from your app store.
 
-OpenShot is a free and open-source video editor capable of powerful color grading, masking, keyframe animation, and more. Download it from their [official website.](https://www.openshot.org/)
+### OpenShot
 
-## Shotcut
+[OpenShot](https://www.openshot.org/) is a free and open-source video editor capable of powerful color grading, masking, keyframe animation, and more. Download it from their official website.
 
-Shotcut is a free and open-source video editor, equipped with many video effects, comprehensive format support, and powerful audio effects. Download it from your app store or find it here:
+### Shotcut
 
-- [Flathub](https://flathub.org/en/apps/org.shotcut.Shotcut)
+[Shotcut](https://www.shotcut.org/) is a free and open-source video editor, equipped with many video effects, comprehensive format support, and powerful audio effects. Download it from your app store.
 
-- [Official website](https://www.shotcut.org/)
+## Editors for Professional Use
 
-## Blender
+These editors are great for professional use and complex video editing projects.
 
-Blender is a free and open-source industry suite of 3D modelling, animation, texturing, video editing, and more. It comes with many tools for all artists. Download it from your app store or find it here:
+### Blender
 
-- [Official website](https://www.blender.org/)
+[Blender](https://www.blender.org/) is a free and open-source suite of 3D modelling, animation, texturing, video editing, and more. It comes with many tools for all artists. Download it from your app store or find it on [Steam](https://store.steampowered.com/app/365670/Blender/).
 
-- [Steam](https://store.steampowered.com/app/365670/Blender/)
+### Lightworks
 
-## Lightworks
+[Lightworks](https://lwks.com/) is a video editor equipped with cloud integration, wide format support, and many quality-of-life features. It comes with free and paid versions. Download it from their official website.
 
-Lightworks is a professional video editor equipped with cloud integration, wide format support, and many quality-of-life features. It comes with free and paid versions. Download it from their [official website](https://lwks.com/).
+### DaVinci Resolve
 
-## DaVinci Resolve
-
-DaVinci Resolve is an industry-grade video editor that comes with powerful capabilities for motion graphics, color correction, and audio editing. It comes with a free and paid version. However, it can be a tough time getting it to run on Linux.
+[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) is a video editor that comes with powerful capabilities for motion graphics, color correction, and audio editing. It comes with a free and paid version. However, it can be a tough time getting it to run on Linux.
 
 <Alert type="warning">
   The free version of DaVinci Resolve on Linux does not support H.264 and H.265
@@ -66,7 +63,7 @@ Next, install the necessary dependencies that the installer does not:
 sudo dnf install libxcrypt-compat mesa-libGLU
 ```
 
-Finally, for systems running Ultramarine with Plasma, create a file titled `DaVinci_Resolve_main_window_always_with_titlebar_and_frame.kwinrule`. Inside it, paste the following:
+Finally, for systems running Ultramarine Desktop, create a file titled `DaVinci_Resolve_main_window_always_with_titlebar_and_frame.kwinrule`. Inside it, paste the following:
 
 ```bash
 [DaVinci Resolve main window always with titlebar and frame]
@@ -87,6 +84,6 @@ DaVinci Resolve is now ready for use!
 
 ## Can I Use Adobe Premiere Pro, After Effects, or Express?
 
-Unfortunately, Adobe video editing software, alongside the rest of the Adobe suite, are not officially supported on Linux. While you can run some of their suite through Windows compatibility software, this is not a reliable experience. We would not recommend using these methods for your work.
+The Adobe suite is not compatible with Ultramarine. While you may be able to run Adobe through compatibility software (like WINE), it's not a reliable experience. We recommend trying one of the many compatible alternatives.
 
 #### [← Back To: Gaming](/en/usage/gaming)
