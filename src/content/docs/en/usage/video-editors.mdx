@@ -1,0 +1,92 @@
+---
+title: Video Editing
+description: "Expressing creativity on Linux"
+---
+
+import Alert from "@components/Docs/Alert.astro";
+
+Many video editors are available on Ultramarine. Here are some of the best.
+
+## KdenLive
+
+Kdenlive is a free and open-source video editor designed for all use-cases. It features color mixing, configurable shortcuts, motion tracking, and more. Download it from your app store or find it here:
+
+- [Flathub](https://flathub.org/en/apps/org.kde.kdenlive)
+- [KDE Applications](https://apps.kde.org/kdenlive/)
+
+## OpenShot
+
+OpenShot is a free and open-source video editor capable of powerful color grading, masking, keyframe animation, and more. Download it from their [official website.](https://www.openshot.org/)
+
+## Shotcut
+
+Shotcut is a free and open-source video editor, equipped with many video effects, comprehensive format support, and powerful audio effects. Download it from your app store or find it here:
+
+- [Flathub](https://flathub.org/en/apps/org.shotcut.Shotcut)
+
+- [Official website](https://www.shotcut.org/)
+
+## Blender
+
+Blender is a free and open-source industry suite of 3D modelling, animation, texturing, video editing, and more. It comes with many tools for all artists. Download it from your app store or find it here:
+
+- [Official website](https://www.blender.org/)
+
+- [Steam](https://store.steampowered.com/app/365670/Blender/)
+
+## Lightworks
+
+Lightworks is a professional video editor equipped with cloud integration, wide format support, and many quality-of-life features. It comes with free and paid versions. Download it from their [official website](https://lwks.com/).
+
+## DaVinci Resolve
+
+DaVinci Resolve is an industry-grade video editor that comes with powerful capabilities for motion graphics, color correction, and audio editing. It comes with a free and paid version. However, it can be a tough time getting it to run on Linux.
+
+<Alert type="warning">
+  The free version of DaVinci Resolve on Linux does not support H.264 and H.265
+  encoded video. This is only available on the studio version. Furthermore, AV1
+  encoded video is not supported on either version on Linux.
+</Alert>
+
+### Installing DaVinci Resolve
+
+First, download the Linux version from their [official website](https://www.blackmagicdesign.com/products/davinciresolve/).
+
+Next, extract it and open a terminal pointing to the newly created directory, to run the installer:
+
+```shell
+SKIP_PACKAGE_CHECK=1 ./[Davinci Resolve Installer File].run
+```
+
+Replace "[Davinci Resolve Installer File].run" with its respective `.run` file.
+
+Next, install the necessary dependencies that the installer does not:
+
+```shell
+sudo dnf install libxcrypt-compat mesa-libGLU
+```
+
+Finally, for systems running Ultramarine with Plasma, create a file titled `DaVinci_Resolve_main_window_always_with_titlebar_and_frame.kwinrule`. Inside it, paste the following:
+
+```bash
+[DaVinci Resolve main window always with titlebar and frame]
+Description=DaVinci Resolve main window always with titlebar and frame
+clientmachinematch=0
+noborder=false
+noborderrule=2
+titlematch=0
+types=1
+wmclass=resolve
+wmclasscomplete=false
+wmclassmatch=1
+```
+
+Open _System Settings_, navigate to _Window Management_, then _Window Rules_, and import this file.
+
+DaVinci Resolve is now ready for use!
+
+## Can I Use Adobe Premiere Pro, After Effects, or Express?
+
+Unfortunately, Adobe video editing software, alongside the rest of the Adobe suite, are not officially supported on Linux. While you can run some of their suite through Windows compatibility software, this is not a reliable experience. We would not reccomend using these methods for your work.
+
+#### [← Back To: Gaming](/en/usage/gaming)
