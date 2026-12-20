@@ -34,6 +34,6 @@
     "html-escaper": "^3.0.3",
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
-    "wrangler": "^4.172.1"
+    "wrangler": "^4.174.0"
   }
 }
