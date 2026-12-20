@@ -21,7 +21,7 @@
     "@iconify-json/bi": "^1.2.7",
     "@iconify-json/lucide": "^1.2.167",
     "@iconify-json/ph": "^1.2.2",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "astro": "^7.5.2",
