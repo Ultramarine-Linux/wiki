@@ -13,43 +13,69 @@ These editors are great for passion projects, hobbyists, and relatively simple v
 
 ### Kdenlive
 
-[Kdenlive](https://apps.kde.org/kdenlive/) is a free and open-source video editor designed for all use-cases. It features color mixing, configurable shortcuts, motion tracking, and more. Download it from your app store.
+[Kdenlive](https://apps.kde.org/kdenlive/) is a free and open-source video editor, widely regarded as the best open-source one on Linux. It is developed by the KDE community, and comes with features such as advanced color mixing, configurable shortcuts, and motion tracking.
+
+You can install Kdenlive in two ways:
+
+1. Install the Flatpak version from Flathub (user-only).
+2. Install the `kdenlive` package from the Fedora "updates" repository (system-wide).
+
+The first option is recommended, as it provides a sandboxed installation and easier updates. However, the second option is also available if you prefer direct integration with your system.
 
 ### OpenShot
 
-[OpenShot](https://www.openshot.org/) is a free and open-source video editor capable of powerful color grading, masking, keyframe animation, and more. Download it from their official website.
+[OpenShot](https://www.openshot.org/) is a free and open-source video editor. It is easy to learn, equipped with an intuitive keyframe workflow, and supports 3D animated graphics. You can install it in two ways:
+
+1. Install the AppImage version from their official website (user-only).
+2. Install the Flatpak version from Flathub (user-only).
+
+Please note that the Flathub version is an unofficial community package, and may not be as reliable as the AppImage version.
 
 ### Shotcut
 
-[Shotcut](https://www.shotcut.org/) is a free and open-source video editor, equipped with many video effects, comprehensive format support, and powerful audio effects. Download it from your app store.
+[Shotcut](https://www.shotcut.org/) is a free and open-source video editor, equipped with comprehensive format support and supports many hardware products for video editing. You can install it in two ways:
+
+1. Install the Flatpak version from Flathub (user-only).
+2. Install the AppImage version from their official website (user-only).
+
+The first option is reccommended, as it automatically creates a shortcut in your application menu. However, the second option is also available if you prefer a more portable installation.
+
+### Blender
+
+[Blender](https://www.blender.org/) is a free and open-source suite of 3D modelling, animation, texturing, video editing, and more. It comes with many tools for all artists. You can install it in four ways:
+
+1. Download the executable from their official website.
+2. Install the `blender` package from the Fedora "updates" repository.
+3. Install the Flatpak version from Flathub (user-only).
+4. Install the Steam version.
+
+The first and fourth option are reccomended, as they are officially provided.
 
 ## Editors for Professional Use
 
 These editors are great for professional use and complex video editing projects.
 
-### Blender
-
-[Blender](https://www.blender.org/) is a free and open-source suite of 3D modelling, animation, texturing, video editing, and more. It comes with many tools for all artists. Download it from your app store or find it on [Steam](https://store.steampowered.com/app/365670/Blender/).
-
 ### Lightworks
 
-[Lightworks](https://lwks.com/) is a video editor equipped with cloud integration, wide format support, and many quality-of-life features. It comes with free and paid versions. Download it from their official website.
+[Lightworks](https://lwks.com/) is a video editor equipped with cloud integration, wide format support, and many quality-of-life features. It comes with free and paid versions. You can install it in two ways:
+
+1. Install the system package from their official website.
+2. Install the Flatpak version from their official website (user-only).
 
 ### DaVinci Resolve
 
 [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) is a video editor that comes with powerful capabilities for motion graphics, color correction, and audio editing. It comes with a free and paid version. However, it can be a tough time getting it to run on Linux.
 
 <Alert type="warning">
-  The free version of DaVinci Resolve on Linux does not support H.264 and H.265
-  encoded video. This is only available on the studio version. Furthermore, AV1
-  encoded video is not supported on either version on Linux.
+  On Linux, only the paid "Studio" version of DaVinci Resolve supports H.264 and
+  H.265 encoding. AV1 encoding is not supported on either version.
 </Alert>
 
 ### Installing DaVinci Resolve
 
 First, download the Linux version from their [official website](https://www.blackmagicdesign.com/products/davinciresolve/).
 
-Next, extract it and open a terminal pointing to the newly created directory, to run the installer:
+Next, extract it and open a terminal within the newly created directory, and run the installer:
 
 ```shell
 SKIP_PACKAGE_CHECK=1 ./[Davinci Resolve Installer File].run
@@ -78,12 +104,17 @@ wmclasscomplete=false
 wmclassmatch=1
 ```
 
-Open _System Settings_, navigate to _Window Management_, then _Window Rules_, and import this file.
+Open _System Settings_, under _Window Management_, navigate to _Window Rules_, and import this file.
 
 DaVinci Resolve is now ready for use!
 
 ## Can I Use Adobe Premiere Pro, After Effects, or Express?
 
-The Adobe suite is not compatible with Ultramarine. While you may be able to run Adobe through compatibility software (like WINE), it's not a reliable experience. We recommend trying one of the many compatible alternatives.
+The Adobe suite is not compatible with Ultramarine. While you may be able to run Adobe through compatibility software (like WINE), it's not a reliable experience. We recommend trying one of the many compatible alternatives. Other editors are also incompatible, including but not limited to:
+
+- Final Cut Pro
+- Vegas Pro
+- iMovie
+- Wondershare Filmora
 
 #### [← Back To: Gaming](/en/usage/gaming)
