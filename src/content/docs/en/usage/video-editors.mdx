@@ -1,0 +1,120 @@
+---
+title: Video Editing
+description: "Expressing creativity on Linux"
+---
+
+import Alert from "@components/Docs/Alert.astro";
+
+Many video editors are available on Ultramarine. Here are some of the best.
+
+## Editors for Personal Use
+
+These editors are great for passion projects, hobbyists, and relatively simple video editing. Best part is: They're all free!
+
+### Kdenlive
+
+[Kdenlive](https://apps.kde.org/kdenlive/) is a free and open-source video editor, widely regarded as the best open-source one on Linux. It is developed by the KDE community, and comes with features such as advanced color mixing, configurable shortcuts, and motion tracking.
+
+You can install Kdenlive in two ways:
+
+1. Install the Flatpak version from Flathub (user-only).
+2. Install the `kdenlive` package from the Fedora "updates" repository (system-wide).
+
+The first option is recommended, as it provides a sandboxed installation and easier updates. However, the second option is also available if you prefer direct integration with your system.
+
+### OpenShot
+
+[OpenShot](https://www.openshot.org/) is a free and open-source video editor. It is easy to learn, equipped with an intuitive keyframe workflow, and supports 3D animated graphics. You can install it in two ways:
+
+1. Install the AppImage version from their official website (user-only).
+2. Install the Flatpak version from Flathub (user-only).
+
+Please note that the Flathub version is an unofficial community package, and may not be as reliable as the AppImage version.
+
+### Shotcut
+
+[Shotcut](https://www.shotcut.org/) is a free and open-source video editor, equipped with comprehensive format support and supports many hardware products for video editing. You can install it in two ways:
+
+1. Install the Flatpak version from Flathub (user-only).
+2. Install the AppImage version from their official website (user-only).
+
+The first option is recommended, as it automatically creates a shortcut in your application menu. However, the second option is also available if you prefer a more portable installation.
+
+### Blender
+
+[Blender](https://www.blender.org/) is a free and open-source suite of 3D modelling, animation, texturing, video editing, and more. It comes with many tools for all artists. You can install it in four ways:
+
+1. Download the executable from their official website.
+2. Install the `blender` package from the Fedora "updates" repository.
+3. Install the Flatpak version from Flathub (user-only).
+4. Install the Steam version.
+
+The first and fourth option are recommended, as they are officially provided.
+
+## Editors for Professional Use
+
+These editors are great for professional use and complex video editing projects.
+
+### Lightworks
+
+[Lightworks](https://lwks.com/) is a video editor equipped with cloud integration, wide format support, and many quality-of-life features. It comes with free and paid versions. You can install it in two ways:
+
+1. Install the system package from their official website.
+2. Install the Flatpak version from their official website (user-only).
+
+### DaVinci Resolve
+
+[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) is a video editor that comes with powerful capabilities for motion graphics, color correction, and audio editing. It comes with a free and paid version. However, it can be a tough time getting it to run on Linux.
+
+<Alert type="warning">
+  On Linux, only the paid "Studio" version of DaVinci Resolve supports H.264 and
+  H.265 encoding. AV1 encoding is not supported on either version.
+</Alert>
+
+### Installing DaVinci Resolve
+
+First, download the Linux version from their [official website](https://www.blackmagicdesign.com/products/davinciresolve/).
+
+Next, extract it and open a terminal within the newly created directory, and run the installer:
+
+```shell
+SKIP_PACKAGE_CHECK=1 ./[Davinci Resolve Installer File].run
+```
+
+Replace "[Davinci Resolve Installer File].run" with its respective `.run` file.
+
+Next, install the necessary dependencies that the installer does not:
+
+```shell
+sudo dnf install libxcrypt-compat mesa-libGLU
+```
+
+Finally, for systems running Ultramarine Desktop, create a file titled `DaVinci_Resolve_main_window_always_with_titlebar_and_frame.kwinrule`. Inside it, paste the following:
+
+```bash
+[DaVinci Resolve main window always with titlebar and frame]
+Description=DaVinci Resolve main window always with titlebar and frame
+clientmachinematch=0
+noborder=false
+noborderrule=2
+titlematch=0
+types=1
+wmclass=resolve
+wmclasscomplete=false
+wmclassmatch=1
+```
+
+Open _System Settings_, under _Window Management_, navigate to _Window Rules_, and import this file.
+
+DaVinci Resolve is now ready for use!
+
+## Can I Use Adobe Premiere Pro, After Effects, or Express?
+
+The Adobe suite is not compatible with Ultramarine. While you may be able to run Adobe through compatibility software (like WINE), it's not a reliable experience. We recommend trying one of the many compatible alternatives. Other editors are also incompatible, including but not limited to:
+
+- Final Cut Pro
+- Vegas Pro
+- iMovie
+- Wondershare Filmora
+
+#### [← Back To: Gaming](/en/usage/gaming)
