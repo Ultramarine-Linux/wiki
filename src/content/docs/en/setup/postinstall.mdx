@@ -20,7 +20,7 @@ Then, reboot your system.
 <Alert type="warning">
   You MUST wait until the process is finished before rebooting. Rebooting too
   early might result in a broken driver installation! This may take upwards of
-  15 minutes! You can check the progress by running `sudo akmods`
+  15 minutes! You can check the progress by running `sudo akmods`.
 </Alert>
 
 ### Use NVIDIA Graphics Card as the primary card on Optimus Laptops
@@ -64,7 +64,7 @@ You may want to back up your files to an external volume, you can use [Pika Back
 
 Instructions are available on the [Pika Backup] and [Déjà Dup] websites.
 
-[Déjà Dup]: https://wiki.gnome.org/Apps/DejaDup
+[Déjà Dup]: https://apps.gnome.org/DejaDup/
 [Pika Backup]: https://apps.gnome.org/PikaBackup/
 
 # Advanced Tweaks
@@ -84,7 +84,7 @@ systemd-boot, a modern bootloader. It may even speed up boot!
 </Alert>
 
 1. Make sure you turn off Secure Boot in your UEFI settings for now, You can re-enable it later after you [sign systemd-boot with your own keys.](#secure-boot-with-systemd-boot)
-2. Remove GRUB  and shim from protected packages:
+2. Remove GRUB and shim from protected packages:
 
 ```bash
 sudo rm /etc/dnf/protected.d/grub* && sudo rm /etc/dnf/protected.d/shim*
